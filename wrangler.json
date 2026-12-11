@@ -1,0 +1,23 @@
+{
+  "name": "kupa",
+  "main": "worker.js",
+  "compatibility_date": "2025-09-01",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "kupa"
+    }
+  ],
+  "triggers": {
+    "crons": [
+      "0 4 * * *",
+      "0 6 * * 0"
+    ]
+  },
+  "vars": {
+    "GEMINI_MODEL": "gemini-2.5-flash"
+  },
+  "observability": {
+    "enabled": true
+  }
+}

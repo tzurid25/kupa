@@ -1,0 +1,29 @@
+{
+  "name": "kupa",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "הקופה שלנו – ניהול כלכלי זוגי",
+  "scripts": {
+    "deploy": "wrangler deploy",
+    "dev": "wrangler dev"
+  },
+  "devDependencies": {
+    "wrangler": "4.171.1"
+  },
+  "cloudflare": {
+    "label": "הקופה שלנו",
+    "products": [
+      "Workers",
+      "D1"
+    ],
+    "bindings": {
+      "DB": {
+        "description": "מסד הנתונים של הקופה – נוצר אוטומטית."
+      },
+      "GEMINI_MODEL": {
+        "description": "אין צורך לשנות."
+      }
+    }
+  }
+}
